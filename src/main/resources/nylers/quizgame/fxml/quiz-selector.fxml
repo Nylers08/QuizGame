@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nylers.quizgame.controllers.QuizSelector">
+   <children>
+      <ImageView fitHeight="720.0" fitWidth="1280.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/royalty-background.png" />
+         </image>
+      </ImageView>
+      <ScrollPane hbarPolicy="NEVER" hmax="0.0" prefHeight="720.0" prefWidth="1280.0" stylesheets="@../css/quiz-selector-scroll-pane.css">
+         <content>
+            <AnchorPane fx:id="paneQuizCards" prefHeight="720.0" prefWidth="1280.0" />
+         </content>
+      </ScrollPane>
+      <Button layoutX="1180.0" layoutY="20.0" mnemonicParsing="false" onAction="#createNewQuiz" prefHeight="40.0" prefWidth="40.0" stylesheets="@../css/buttons-main-menu.css" text="+" />
+      <Button layoutX="20.0" layoutY="20.0" mnemonicParsing="false" onAction="#toMainMenu" prefHeight="40.0" prefWidth="120.0" stylesheets="@../css/buttons-main-menu.css" text="Назад" />
+   </children>
+</AnchorPane>
