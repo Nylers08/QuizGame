@@ -1,0 +1,12 @@
+.image-view {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0.3, 0, 2);
+    -fx-border-color: #7b4a1e;
+    -fx-border-width: 3;
+    -fx-border-radius: 10 10 0 0; /* только верхние углы */
+    -fx-background-radius: 10 10 0 0;
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d); /* древесный контур */
+
+    /* Лёгкий внутренний отблеск */
+    -fx-inner-shadow: dropshadow(gaussian, rgba(255, 220, 180, 0.3), 4, 0.5, 0, 0);
+}

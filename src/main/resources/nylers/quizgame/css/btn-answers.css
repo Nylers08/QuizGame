@@ -1,0 +1,34 @@
+/* ====== Базовый стиль кнопок викторины ====== */
+.button {
+    -fx-background-color:
+            linear-gradient(to bottom, #c89a6b, #a86b3d); /* дерево */
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-color: linear-gradient(to bottom, #b84a3c, #7a1f1f); /* мягкий красный контур */
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+    -fx-padding: 10 18;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.25), 4, 0, 0, 2);
+}
+
+/* ====== Наведение ====== */
+.button:hover {
+    -fx-background-color:
+            linear-gradient(to bottom, #dca36e, #c1793f);
+    -fx-border-color: linear-gradient(to bottom, #e45b4a, #a62e2e); /* чуть ярче */
+        -fx-effect: dropshadow(gaussian, rgba(255, 180, 150, 0.5), 12, 0.4, 0, 0);
+}
+
+/* ====== Нажатие ====== */
+.button:pressed {
+     -fx-background-color:
+            linear-gradient(to bottom, #8b4d2d, #5a2c15);
+        -fx-border-color: linear-gradient(to bottom, #8b2b2b, #551010);
+        -fx-text-fill: #f2e2d0;
+        -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 4, 0, 0, 1);
+    }
+}

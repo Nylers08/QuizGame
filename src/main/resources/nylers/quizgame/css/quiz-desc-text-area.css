@@ -1,0 +1,47 @@
+/* TextArea — внешний контейнер */
+.text-area {
+    -fx-background-color: transparent; /* внешний фон прозрачный, весь вид формирует .content */
+    -fx-background-insets: 0;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+
+    /* рамка вокруг всей text-area (можно оставить или убрать, зависит от визуала) */
+    -fx-border-color: rgba(123, 74, 30, 0.9);
+    -fx-border-width: 2;
+    -fx-border-insets: 0;        /* ВАЖНО: выравниваем inset рамки */
+    -fx-padding: 0;              /* убираем внешние отступы, чтобы внутренняя область занимала всё */
+
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 8, 0, 0, 3);
+}
+
+/* внутренняя область, где рисуется фон и текст */
+.text-area .content {
+    -fx-background-color: linear-gradient(to bottom, #c89a6b, #a86b3d); /* перелив древесный */
+    -fx-background-insets: 0;      /* НОЛЬ — чтобы фон начинался прямо от внутренней границы рамки */
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+
+    -fx-padding: 8px 16px;         /* отступы для текста */
+}
+
+/* viewport (зона прокрутки) тоже должен быть прозрачным/вписываться) */
+.text-area .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 12px;
+}
+
+/* текстовые параметры (если нужно) */
+.text-area .text {
+    -fx-fill: #ffffff;
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 18px;
+    /* имитация аккуратного контура вокруг букв */
+    /*-fx-effect: dropshadow(gaussian, rgba(0,0,0,0.9), 1.2, 0.8, 0, 0);*/
+}
+
+/* состояние фокуса — сохраняем тот же вид, можно чуть подсветить */
+.text-area:focused .content {
+    -fx-background-color: linear-gradient(to bottom, #d7a879, #b6733d);
+    -fx-border-color: rgba(123, 74, 30, 1); /* опционально */
+}

@@ -1,0 +1,48 @@
+.text-area {
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d);
+
+    -fx-background-radius: 12;
+    -fx-background-insets: 0;
+    -fx-border-radius: 12;
+
+    -fx-border-color: rgba(40,180,40,0.9);
+    -fx-border-width: 3px;
+
+    -fx-text-fill: #fff;
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 13px;
+
+    -fx-padding: 6 10 6 10;
+    -fx-effect: dropshadow(gaussian, rgba(40,180,40,0.25), 6, 0, 0, 2);
+}
+
+.text-area .content {
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d);
+    -fx-background-radius: 0;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* hover */
+.text-area:hover {
+    -fx-background-color:
+        linear-gradient(to bottom, #d7a97b, #b6733e);
+    -fx-border-color: rgba(50,200,50,1);
+}
+
+.text-area:hover .content {
+    -fx-background-color:
+        linear-gradient(to bottom, #d7a97b, #b6733e);
+}
+
+/* focus */
+.text-area:focused {
+    -fx-border-color: rgba(60,240,60,1);
+    -fx-effect: dropshadow(gaussian, rgba(60,240,60,0.35), 10, 0.3, 0, 0);
+}
+.text-area:focused .content {
+    -fx-background-color:
+        linear-gradient(to bottom, #d2a072, #b36e3c);
+}

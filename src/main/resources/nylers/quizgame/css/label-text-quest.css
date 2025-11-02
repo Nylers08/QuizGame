@@ -1,0 +1,18 @@
+.label {
+    -fx-background-color: rgba(200, 154, 107, 0.6);
+    -fx-text-fill: #fff; /* тёплый белый */
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 24px;
+    -fx-padding: 8px 16px;
+
+    /* Скругление всех углов */
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+
+    /* Мягкий контур */
+    -fx-border-color: rgba(123, 74, 30, 0.9);
+    -fx-border-width: 2;
+
+    /* Мягкая тень */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 8, 0, 0, 3);
+}

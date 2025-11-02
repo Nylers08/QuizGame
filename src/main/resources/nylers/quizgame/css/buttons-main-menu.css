@@ -1,0 +1,49 @@
+.button {
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d); /* дерево */
+    -fx-background-radius: 12;
+    -fx-background-insets: 0;
+    -fx-text-fill: #fff;
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 3);
+    -fx-cursor: hand;
+    -fx-padding: 8 16 8 16;
+    -fx-border-radius: 11;
+    -fx-border-color: linear-gradient(to bottom, #b84a3c, #7a1f1f); /* мягкий красный контур */
+    -fx-border-width: 2;
+    -fx-transition: all 0.25s ease-in-out;
+}
+
+/* При наведении курсора */
+.button:hover {
+    -fx-background-color:
+        linear-gradient(to bottom, #dca36e, #c1793f);
+    -fx-border-color: linear-gradient(to bottom, #e45b4a, #a62e2e); /* чуть ярче */
+    -fx-effect: dropshadow(gaussian, rgba(255, 180, 150, 0.5), 12, 0.4, 0, 0);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+/* При нажатии */
+.button:pressed {
+    -fx-background-color:
+        linear-gradient(to bottom, #8b4d2d, #5a2c15);
+    -fx-border-color: linear-gradient(to bottom, #8b2b2b, #551010);
+    -fx-text-fill: #f2e2d0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 4, 0, 0, 1);
+    -fx-scale-x: 0.97;
+    -fx-scale-y: 0.97;
+}
+
+/* Для отключённой кнопки */
+.button:disabled {
+    -fx-opacity: 0.5;
+    -fx-cursor: default;
+}
+
+/* Мягкое сияние при фокусе */
+.button:focused {
+    -fx-effect: dropshadow(gaussian, rgba(255, 100, 80, 0.6), 10, 0.4, 0, 0);
+}

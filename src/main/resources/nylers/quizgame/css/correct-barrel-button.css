@@ -1,0 +1,73 @@
+/* barrel-button-green.css */
+.button {
+
+    -fx-background-radius: 999px;
+    -fx-background-insets: 0;
+    -fx-border-radius: 990px;
+
+    /* древесный фон */
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 0% 100%, #e6c391 0%, #d1a05f 40%, #b97a3e 100%),
+        radial-gradient(center 50% 30%, radius 60%, rgba(255,255,255,0.08), transparent 40%);
+
+    /* мягкий зелёный контур */
+    -fx-border-color: rgba(80, 220, 80, 0.8);
+    -fx-border-width: 4px;
+
+    /* зелёная мягкая тень */
+    -fx-effect: dropshadow(gaussian, rgba(0, 100, 0, 0.4), 10, 0.3, 0, 4),
+                innershadow(gaussian, rgba(0,0,0,0.12), 6, 0.0, 0, -3);
+
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+
+    /* зелёный текст с чёрной обводкой */
+    -fx-text-fill: #fff; /* зелёный текст */
+    -fx-padding: 6px;
+    -fx-cursor: hand;
+}
+
+/* Текст — зелёный с чёрным контуром и мягким свечением */
+.button .text {
+    -fx-fill: #fff;
+    -fx-effect:
+        dropshadow(gaussian, rgba(0,255,0,0.25), 8, 0.0, 0, 0); /* мягкое зелёное свечение */
+}
+
+/* Наведение — кнопка слегка светлеет, усиливается тень и свечение */
+.button:hover {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 0% 100%, #f0cfa2 0%, #dca86e 50%, #c48548 100%),
+        radial-gradient(center 50% 30%, radius 60%, rgba(255,255,255,0.15), transparent 50%);
+
+    -fx-border-color: rgba(80, 220, 80, 0.7);
+    -fx-effect:
+        dropshadow(gaussian, rgba(60, 200, 60, 0.5), 14, 0.4, 0, 3),
+        dropshadow(gaussian, rgba(0,0,0,0.35), 10, 0.2, 0, 4);
+
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+    -fx-translate-y: -1px;
+}
+
+/* Нажатие — чуть темнее и опускается вниз */
+.button:pressed {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 0% 100%, #cfa16a 0%, #b67a44 100%),
+        radial-gradient(center 50% 30%, radius 60%, rgba(255,255,255,0.03), transparent 40%);
+
+    -fx-effect:
+        dropshadow(gaussian, rgba(0, 90, 0, 0.4), 8, 0.3, 0, 2),
+        innershadow(gaussian, rgba(0,0,0,0.22), 8, 0.0, 0, 2);
+
+    -fx-translate-y: 2px;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+/* Фокус */
+.button:focused {
+    -fx-border-color: rgba(80, 220, 80, 0.8);
+    -fx-border-width: 4.5px;
+}

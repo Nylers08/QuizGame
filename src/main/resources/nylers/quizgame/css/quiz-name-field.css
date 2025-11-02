@@ -1,0 +1,37 @@
+.text-field {
+    /* Древесный фон */
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d);
+
+    /* Лёгкое скругление */
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+
+    /* Мягко-красный контур */
+    -fx-border-color: #7b3a2b;
+    -fx-border-width: 2;
+
+    /* Текст */
+    -fx-text-fill: #fff8f0;
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 14px;
+
+    /* Отступы */
+    -fx-padding: 4 8 4 8;
+
+    /* Объём */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0, 0, 2);
+}
+
+/* Наведение: чуть теплее */
+.text-field:hover {
+    -fx-background-color:
+        linear-gradient(to bottom, #d5a77a, #b6733f);
+}
+
+/* Фокус: контур немного ярче */
+.text-field:focused {
+    -fx-border-color: #9f4633;
+    -fx-background-color:
+        linear-gradient(to bottom, #d2a072, #b36e3c);
+}

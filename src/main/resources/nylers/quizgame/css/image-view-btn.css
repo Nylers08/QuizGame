@@ -1,0 +1,19 @@
+.button {
+    -fx-background-color: transparent; /* фон прозрачный */
+    -fx-border-color: #7b4a1e; /* мягкий коричнево-древесный контур */
+    -fx-border-width: 3px;
+    -fx-border-radius: 0; /* квадратные углы */
+    -fx-background-radius: 0;
+    -fx-padding: 0; /* важно, чтобы картинка не сжималась */
+    -fx-cursor: hand;
+}
+
+/* hover — немного подсветим */
+.button:hover {
+    -fx-border-color: #a85b2e;
+}
+
+/* pressed — лёгкое затемнение */
+.button:pressed {
+    -fx-border-color: #5a2c15;
+}

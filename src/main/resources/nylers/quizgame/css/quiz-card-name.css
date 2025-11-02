@@ -1,0 +1,19 @@
+.label {
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d); /* дерево */
+    -fx-text-fill: #fff8f0; /* тёплый белый, как свет от лампы */
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 18px;
+    -fx-padding: 8px 16px;
+
+    /* Закругление только нижнего левого угла */
+    -fx-background-radius: 0 0 0 10px;
+    -fx-border-radius: 0 0 0 10px;
+
+    /* Мягкий контур */
+    -fx-border-color: #7b4a1e;
+    -fx-border-width: 2;
+
+    /* Тёплая тень */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 6, 0, 0, 3)
+}

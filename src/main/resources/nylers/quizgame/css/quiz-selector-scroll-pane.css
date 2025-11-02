@@ -1,0 +1,57 @@
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+/* внутренняя область */
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* горизонтальный и вертикальный скроллбары */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+/* трек (фон полосы прокрутки) */
+.scroll-bar .track {
+    -fx-background-color: rgba(80, 50, 30, 0.2);
+    -fx-background-radius: 999px;
+}
+
+/* сам ползунок (thumb) */
+.scroll-bar .thumb {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 0% 100%, #f5b4b4 0%, #d85a5a 60%, #a23a3a 100%);
+    -fx-background-radius: 999px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0.2, 0, 1);
+    -fx-padding: 4px;
+    -fx-cursor: hand;
+}
+
+/* при наведении */
+.scroll-bar .thumb:hover {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 0% 100%, #ffcccc 0%, #e46a6a 60%, #b44545 100%);
+    -fx-effect: dropshadow(gaussian, rgba(255,100,100,0.4), 6, 0.3, 0, 0);
+}
+
+/* при нажатии */
+.scroll-bar .thumb:pressed {
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 0% 100%, #b44545 0%, #912f2f 100%);
+}
+
+/* стрелки в углах (обычно скрыты, но если активны) */
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+/* убираем рамку вокруг всей полосы */
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-insets: 0;
+    -fx-padding: 4;
+}

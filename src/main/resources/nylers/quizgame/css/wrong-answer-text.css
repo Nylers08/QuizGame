@@ -1,0 +1,66 @@
+.text-area {
+    /* Фон — древесный градиент */
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d);
+
+    /* скруглений */
+    -fx-background-radius: 12;
+    -fx-background-insets: 0;
+    -fx-border-radius: 11;
+
+    /* Контур — мягко-красный */
+    -fx-border-color: rgb(200,8,8);
+    -fx-border-width: 3px;
+
+    /* Текст */
+    -fx-text-fill: #fff; /* тёплый красноватый цвет текста */
+    -fx-font-family: "Segoe UI Semibold";
+    -fx-font-size: 13px;
+    -fx-alignment: center; /* текст по центру */
+
+    /* Внутренние отступы */
+    -fx-padding: 6 10 6 10;
+
+    /* Тень для лёгкого объёма */
+    -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.25), 6, 0, 0, 2);
+
+    /* Анимация при наведении */
+    -fx-transition: all 0.25s ease-in-out;
+
+    -fx-control-inner-background: transparent;
+}
+.text-area .content {
+    -fx-background-color:
+        linear-gradient(to bottom, #c89a6b, #a86b3d);
+    -fx-background-radius: 0;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* hover */
+.text-area:hover {
+    -fx-background-color:
+        linear-gradient(to bottom, #d7a97b, #b6733e);
+    -fx-border-color: rgba(200,50,50,1);
+}
+
+.text-area:hover .content {
+    -fx-background-color:
+        linear-gradient(to bottom, #d7a97b, #b6733e);
+}
+
+/* focus */
+.text-area:focused {
+    -fx-border-color: rgba(240,60,60,1);
+    -fx-effect: dropshadow(gaussian, rgba(240,60,60,0.35), 10, 0.3, 0, 0);
+}
+.text-area:focused .content {
+    -fx-background-color:
+        linear-gradient(to bottom, #d2a072, #b36e3c);
+}
+
+.text-area .viewport {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 12px;
+}
